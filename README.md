@@ -103,9 +103,9 @@ SQL | MySQL | Data Modeling | ETL | Data Cleaning | Data Validation | Power BI |
 
 ## Author
 
-**Alam Rish**
+**Alam Rishi**
 
-GitHub: [AlamRish](https://github.com/AlamRish)
+GitHub: [AlamRishi](https://github.com/AlamRishi)
 
 
 
@@ -125,6 +125,12 @@ The following screenshots highlight selected dashboards developed using Power BI
 
 ### 4. Tournament Dashboard
 <img src="05_Dashboard_Screenshots/Tournament.png" width="800" alt="Tournament Dashboard">
+
+### 5. Global Insights Dashboard
+<img src="05_Dashboard_Screenshots/Global_Insights.png" width="800" alt="Global Insights Dashboard">
+
+### 6. Leaderboard Dashboard
+<img src="05_Dashboard_Screenshots/Leaderboard.png" width="800" alt="Leaderboard Dashboard">
 
 
 
