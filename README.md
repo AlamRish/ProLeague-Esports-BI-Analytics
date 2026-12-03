@@ -126,6 +126,38 @@ The following screenshots highlight selected dashboards developed using Power BI
 ### 4. Tournament Dashboard
 <img src="05_Dashboard_Screenshots/Tournament.png" width="800" alt="Tournament Dashboard">
 
+
+
+
+## Project Resources
+
+| Resource | Description |
+|---|---|
+| [Dataset](01_Dataset/) | Original project datasets |
+| [SQL Scripts](02_SQL_Scripts/) | Database creation, staging, ETL, views, stored procedures and test cases |
+| [Power BI Report](03_PowerBI/) | Interactive Power BI dashboard report |
+| [Documentation](04_Documentation/) | Database and Power BI technical documentation |
+| [Dashboard Screenshots](05_Dashboard_Screenshots/) | Visual previews of project dashboards |
+| [ER Diagram](06_ER_Diagram/Esports_er_diagram.png) | Database entity relationship diagram |
+
+## Key Project Highlights
+
+- Relational database design using MySQL.
+- Data staging, cleaning and transformation using SQL.
+- ETL implementation and data validation.
+- Analytical SQL views and stored procedures.
+- Audit tables and triggers.
+- Interactive Power BI dashboards with DAX measures.
+- KPI monitoring and business insights.
+
+## Project Outcome
+
+Developed an end-to-end Esports Analytics solution integrating
+database development, SQL-based ETL processing and Power BI
+reporting to support analysis of users, players, teams,
+tournaments and other operational areas.
+
+
 ### 5. Global Insights Dashboard
 <img src="05_Dashboard_Screenshots/Global_Insights.png" width="800" alt="Global Insights Dashboard">
 
